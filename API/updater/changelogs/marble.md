@@ -1,3 +1,27 @@
+## 2026-11-30
+
+### Highlights
+- **Pixel Even Dimmer**: Lower brightness at night directly from the main slider (replaces Extra Dim, works with auto-brightness).
+- **30 Hz AOD**: Always-On Display now runs at 30 Hz with OLED idle mode to save battery.
+- **HDR10+ & Ultra HDR**: Hardware HDR10+, Ultra HDR, and hardware HDR/Display P3 tone-mapping (instead of falling back to GPU).
+- **Auto-brightness**: Smoother brightness changes and screen-light compensation for the under-display sensor.
+- **Smoothness & Touch**: Better 120 Hz tuning from boot, smoother notification shade and launcher, higher native touch precision, lower latency, and faster touch wake.
+- **Charging & Battery**: Added 3 charging speed modes (`Settings > Battery`) and real battery health reporting.
+- **Vibrations**: Stock-matched haptic effects, scroll/text feedback, and keyboard vibration slider.
+
+### Other changes
+- **Touchscreen**: Added charger anti-interference mode, proper deep sleep in pocket mode, and gesture fixes.
+- **Display**: Added LiveDisplay Picture adjustment (`Settings > Display`), reduced refresh-rate flicker on `36-02-0a` panels, synced `36-0d-0b` panel init with stock, and fixed unnecessary CPU/GPU high-frequency locks for better battery life.
+- **Wi-Fi**: Enabled Dual-STA for faster network switching.
+- **GPS**: Aligned GPS config with stock for faster and more accurate locks.
+- **Fingerprint & Sensors**: Improved AOD/screen-off power handling for the fingerprint sensor and minor sensor fixes.
+
+### Notes
+- **OTA / Dirty flash**: Available via `Settings > System > System update` from the 25/11 build, or via dirty flash.
+- **Clean flash**: Required from other ROMs (use the latest PixelOS Recovery).
+
+---
+
 ## 2026-11-25
 
 ### Highlights
