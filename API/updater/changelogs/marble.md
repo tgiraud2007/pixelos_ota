@@ -1,3 +1,29 @@
+## 2026-12-05
+
+### Highlights
+- **120 Hz Smoothness & Responsiveness**: Fixed `perfd` getting stuck at 60 Hz after idle, fixed scroll/launch boost hijacking (restoring GPU 324 MHz scroll / 364 MHz launch boosts with clean 220 MHz idle ramp-down), switched SurfaceFlinger to calibrated 3-vsync `WorkDuration` for much smoother heavy scrolling (Instagram, X/Twitter) and QS/shade blur, and converted the Adreno GPU dispatcher lock to `rt_mutex` to eliminate priority-inversion stutters.
+- **Screen Recording Colors**: Fixed dark/washed-out hardware screen recordings by enabling encoder VUI color signaling (`SIGNAL_COLOR_INFO`) and proper BT.709 limited-range colorimetry.
+- **Widevine L1 Streaming & Dolby**: Restored `ro.netflix.bsp_rev` (`Q8450-34634-1`) and dropped secure Dolby Vision decoders so Netflix and protected streaming apps stay on Widevine L1 HD/HDR instead of falling back to L3 SD (Dolby Vision remains enabled for local playback).
+- **Vulkan Games & Game Mode**: Properly disabled Adreno 725 Concurrent Binning in `vulkan.adreno.so` to fix rendering glitches in Vulkan games (e.g. Genshin Impact), and wired Android's automatic Game Mode Power HAL hooks (`Mode::GAME` thermal profile and `Mode::GAME_LOADING` boosts).
+- **AOD Wallpaper & Display**: Enabled lockscreen wallpaper preview with a smooth 600 ms fade-out on short AOD pulses (lift/tap) even without permanent Always-On Display, lowered Night Display minimum color temperature to 1000K, and added HBM sunlight calibration.
+- **Dual-SIM**: Fixed disabled physical SIM cards automatically re-enabling after reboot.
+- **System Updater**: Fixed in-app OTA changelog display, A/B streaming updates, and background update notifications.
+
+### Fixes & Improvements
+- **Audio & 3.5 mm Jack**: Unlocked Hi-Res 3.5 mm jack playback (up to 192 kHz / 24-32 bit) with WCD938x HD2 distortion cancellation, fixed muted headset mic after quick jack plug/unplug bounce, and hardened Bluetooth A2DP capture and low-latency mic switching.
+- **Thermal, Memory & Battery**: Added dedicated SM7475 (`ukee`) Thermal HAL skin sensor config (`quiet_therm`), fixed `mi_thermald` boot screen-state and GPU BCL cooling order, enabled `mmd` ZRAM (`lz4` + idle `zstd` recompression), removed per-IRQ PM QoS wakeup storms in the Goodix touch driver, and cleaned up orphaned background services (`QCC`, `SoterService`, `vppservice`, `mlipay`, `qcc-trd`).
+- **Android 17 UX & Polish**: Enabled one-tap Do Not Disturb QS tile, Notes QS tile and default Notes role, 2-line collapsed message notifications, status bar chip animations, public Battery State of Health API, Smart Battery, and thermal overheat warning.
+- **Camera & Flashlight**: Fixed camera flash brightness after turning off the torch, restored `vidhance` stabilization, patched Android 17 `GraphicBuffer` sizing, and extended the C++ ABI shim for camera blobs.
+- **Display & AOD Stability**: Fixed `36-02-0a` AOD exit command, `DOZE ↔ OFF` transitions and ESD IRQ recovery, and refined UDALS auto-brightness stability during DRM L1 playback and dimming.
+- **Fingerprint, Haptics, Storage & Network**: Fixed `fpc1540`/`goodix_tee` panel notifier conflict (`-EEXIST`), calibrated `SLOW_RISE`/`LOW_TICK` haptics, tuned F2FS/UFS/Wi-Fi 6E latency, disabled idle TCP slow start, enabled VoNR, and optimized the boot animation for smoother playback and faster loading bar start.
+- **Dolby Atmos & Kernel Hardening**: Replaced Dolby app background polling with event-driven `TaskStackListener`, fixed Dolby Codec2 Android 17 sizing and `DolbyC2Client` handling, and hardened Binder RT inheritance, `input-boost`, and battery/thermal sysfs paths.
+
+### Notes
+- **OTA / Dirty flash**: OTA or dirty flash.
+- **Clean flash**: Required from other ROMs (use the latest PixelOS Recovery).
+
+---
+
 ## 2026-11-30
 
 ### Highlights
