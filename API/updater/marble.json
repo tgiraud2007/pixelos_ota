@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1797022220,
+    "datetime": 1797024091,
     "files": [
       {
-        "filename": "PixelOS_marble-17.0-20261211-2050.zip",
+        "filename": "PixelOS_marble-17.0-20261211-2133.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "b61eb3a6797a062aea19fbe24fa251172015246cdaee56723c3d61e82c389cd6",
-        "size": 3116026604,
-        "url": "https://pub-d816a74eb3414cce810b94e5c089c7be.r2.dev/seventeen/marble/PixelOS_marble-17.0-20261211-2050.zip",
-        "ota_property_files": "payload_metadata.bin:4870:209655,payload.bin:4870:3116018578,payload_properties.txt:3116023506:156,apex_info.pb:2375:1448,care_map.pb:3870:953,metadata:69:692,metadata.pb:829:1498                        "
+        "sha256": "f5e09d6370d00a476d7abf8a0ad2e93c313533bebe1a76d55adfd32163d56459",
+        "size": 3116026153,
+        "url": "https://pub-d816a74eb3414cce810b94e5c089c7be.r2.dev/seventeen/marble/PixelOS_marble-17.0-20261211-2133.zip",
+        "ota_property_files": "payload_metadata.bin:4870:209655,payload.bin:4870:3116018127,payload_properties.txt:3116023055:156,apex_info.pb:2375:1448,care_map.pb:3870:953,metadata:69:692,metadata.pb:829:1498                        "
       }
     ],
     "type": "ci",
