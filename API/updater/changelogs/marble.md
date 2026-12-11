@@ -6,7 +6,7 @@
 - **Smoothness & Touch Latency**: Improved 120 Hz frame pacing, scrolling/60→120 Hz boost responsiveness, and Goodix touch latency with zero extra idle battery drain.
 - **Wi-Fi & Idle Battery**: Improved Wi-Fi roaming stability, reduced background log spam, and stopped unnecessary screen-off charger polling.
 - **Dolby Vision**: Enabled hardware composition (no GPU fallback), fixed crashes on fast seeking, and added 4K60 HEVC support.
-- **Haptics & UI Polish**: Added all stock vibration effects, softened `LOW_TICK` feedback, improved status bar padding around the punch-hole camera, and fixed Quick Settings editor stutters.
+- **Haptics & UI Polish**: Added all stock vibration effects, softened `LOW_TICK` feedback, improved status bar padding around the punch-hole camera, fixed Quick Settings editor stutters, and fixed in-app OTA changelog loading.
 
 ---
 
